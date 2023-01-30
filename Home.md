@@ -1,1 +1,1 @@
-Welcome to the journal-Jared-Howse wiki!
+[JavScript](https://github.com/CS2613-WI2023/journal-Jared-Howse/wiki/JS)
