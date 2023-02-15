@@ -8,6 +8,8 @@
   ```
 const var1 = 3
 let var2 = 1
-var hello = "Hello
+var hello = "Hello"
   ```
+
+As you can see above one of the first things you can see about Javascript is its syntax which seems to combine java and python. We have the **OPTION** to use **Semicolons** and **DO NOT** have to declare variable types.
 </details>
