@@ -181,3 +181,11 @@ JavaScript can function just like java but has a lot more apparent flexibility t
 
 Javascript is high-level with garbage collection so we do not have to worry about memory management which can be wanted or unwanted depending on your specific needs.
 </details>
+
+# References
+
+[https://www.w3schools.com/js/default.asp](https://www.w3schools.com/js/default.asp)
+
+[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
+
+[https://nodejs.dev/en/learn/](https://nodejs.dev/en/learn/)
