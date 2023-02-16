@@ -1,7 +1,7 @@
 <details>
   <summary>Syntax and Semantics</summary>
   
-  ### Syntax and Semantics
+  # Syntax and Semantics
   Javascript is a scripting language mainly used for the development of web content. Outside of its popularity for the use of dynamic and unique web content, there are various branches of javascript that allow for different use cases. Node JS is useful for its ability to let us create applications outside of the web dev sphere and run them inside a command line.
 
   ### Some Code
@@ -107,5 +107,75 @@ Parameters do not need to have a data type when being passed into a method.
 </details>
 <details>
 <summary>Data Structures and Libraries</summary>
+# Data Structures and Libraries
 
+Javascript features all different kinds of libraries and imports we can use to create many different things.
+
+## Data Types
+
+### [Numerical](https://www.w3schools.com/js/js_numbers.asp)
+1. int: integer, whole numbers no decimals
+2. float: floating point, decimal numbers
+3. exponent: scientific notation to represent small and big numbers
+
+### [Strings](https://www.w3schools.com/js/js_strings.asp)
+
+1. string: characters, single or double quote
+
+### [Booleans](https://www.w3schools.com/js/js_booleans.asp)
+
+* boolean: Same as any other language -> true, false
+
+### [Data Structs](https://www.w3schools.com/js/js_booleans.asp)
+
+* stacks, queues, PQ, linked lists, arrays, etc..
+
+```
+let arr = [];
+arr[0] = 1;
+
+let line = "Hey this is cool"
+let arr2 = line.split(" ")
+console.log(arr2[0])
+
+Result...
+
+Hey
+```
+
+We can use methods like split to turn something into an indexable structure.
+
+### Libraries
+
+Libraries let us use things and code from a library to complete tasks faster. We can use pre-written code to get things done easily.
+</details>
+<details>
+<summary>Supported Paradigms</summary>
+
+# Supported Paradigms
+
+Javascript as a programming language has lots of different purposes and functions.
+
+### Imperative 
+* Javascript uses loops, conditionals, and other things to modify the program and its values.
+*JavaScript recognizes and can use user input within a program.
+
+### Object Oriented Programming
+* Javascript is object-oriented. We can define objects and use methods on them. We can use inheritance to make objects even more flexible.
+
+###Functional
+* JavaScript is a functional programming language. We can make functions and call them anywhere and can be called on their own.
+
+###Asynchronous 
+*We can execute code independently of each other. We can use this for network requests to make things run seamlessly and not from top to bottom.  
+</details>
+
+<details>
+<summary> Under the Hood </summary>
+# Under the Hood
+Javascript is a programming language that has lots of flexibility to work more like a regular terminal-based language or for extremely complex front-end web development.
+
+JavaScript can function just like java but has a lot more apparent flexibility than we see in python.
+
+Javascript is high-level with garbage collection so we do not have to worry about memory management which can be wanted or unwanted depending on your specific needs.
 </details>
