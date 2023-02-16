@@ -107,6 +107,7 @@ Parameters do not need to have a data type when being passed into a method.
 </details>
 <details>
 <summary>Data Structures and Libraries</summary>
+
 # Data Structures and Libraries
 
 Javascript features all different kinds of libraries and imports we can use to create many different things.
@@ -158,20 +159,21 @@ Javascript as a programming language has lots of different purposes and function
 
 ### Imperative 
 * Javascript uses loops, conditionals, and other things to modify the program and its values.
-*JavaScript recognizes and can use user input within a program.
+* JavaScript recognizes and can use user input within a program.
 
 ### Object Oriented Programming
 * Javascript is object-oriented. We can define objects and use methods on them. We can use inheritance to make objects even more flexible.
 
-###Functional
+### Functional
 * JavaScript is a functional programming language. We can make functions and call them anywhere and can be called on their own.
 
-###Asynchronous 
-*We can execute code independently of each other. We can use this for network requests to make things run seamlessly and not from top to bottom.  
+### Asynchronous 
+* We can execute code independently of each other. We can use this for network requests to make things run seamlessly and not from top to bottom.  
 </details>
 
 <details>
 <summary> Under the Hood </summary>
+
 # Under the Hood
 Javascript is a programming language that has lots of flexibility to work more like a regular terminal-based language or for extremely complex front-end web development.
 
