@@ -200,6 +200,7 @@ To combat this racket actually has an implementation that allows for more or les
 There is an undeniable fact that racket is less popular, especially in larger production settings, but that does not mean it does not have its use cases. For most people racket will seem useless compared to python but that does not mean racket is useless. If your specific use case would work well in racket there is no doubt it can do the job well if you are willing to start from ground zero compared to modern and more popular languages.
 
 You can get a programming job without racket, you can be happy without racket(?), or you can know racket and type lots of parentheses (and get a programming job anyway) :) 
+
 </details>
 
 # References
