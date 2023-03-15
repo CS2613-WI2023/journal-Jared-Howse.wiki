@@ -139,9 +139,21 @@ There is too much to cover for each operation or predicate you can use on a list
    ))
 ```
 * The **first** keyword tells us the first element in the list. We use this within **even?** to check if the element is even, if so we print it. We then do a recursive call but pass the **rest** of the list into the call. This moves the first value to the next value. This allows us to iterate through the whole list and check all of the values for whatever information we may need.
- 
 
-Lists and pairs have their own predicates allocated to them within #lang racket.
+
+```
+;We can also reference different indexes of lists
+> (list-ref (list 'a 'b 'c) 0)
+--
+'a
+> (list-ref (list 'a 'b 'c) 1)
+'b
+> (list-ref (list 'a 'b 'c) 2)
+'c
+> (list-ref (cons 1 2) 0)
+```
+
+Lists and pairs have their own predicates allocated to them within #lang racket just like _list-ref_ and _first_.
 
 ### [Strings](https://www.w3schools.com/js/js_strings.asp)
 
