@@ -171,6 +171,9 @@ As stated above the libraries we use in racket cover a wide range of things beca
 
 # Supported Paradigms
 
+![images](https://user-images.githubusercontent.com/97745940/225396879-f31b1c84-f9f9-4c12-a09b-bdbeac4ded1c.jpeg)
+
+
 Racket as a programming language is general purpose so it covers a wide variety of purposes.
 
 ### Imperative 
