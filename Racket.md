@@ -140,7 +140,7 @@ There is too much to cover for each operation or predicate you can use on a list
 ```
 * The **first** keyword tells us the first element in the list. We use this within **even?** to check if the element is even, if so we print it. We then do a recursive call but pass the **rest** of the list into the call. This moves the first value to the next value. This allows us to iterate through the whole list and check all of the values for whatever information we may need.
 
-
+It is important to analyze how brackets separate parts of a racket program.
 ```
 ;We can also reference different indexes of lists
 > (list-ref (list 'a 'b 'c) 0)
