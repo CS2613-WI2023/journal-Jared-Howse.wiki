@@ -6,38 +6,103 @@
 
   ### How we declare things
   ```
-#lang racket //this is required at the top of every racket file we make (more about this below
-(define x 1) //define is a general word we can use to "make something" from a simple variable to an entire function
+#lang racket
+;this is required at the top of every racket file we make (more about this below
+(define x 1)
+;define is a general word we can use to "make something" from a simple variable to an entire function
 (define b 2)
   ```
 We do not need to specify any data types similar to JS and python.
 
 ### Using define simple and complex
   ```
-const var1 = 3
-let var2 = 1
-var hello = "Hello"
+(define x 1)
+(define lst (list 1 2 3 4 5 6))
+(define (functionName x y)
+   ;function code
+)
   ```
 
-In the code snippet, you can see that variables can be declared in 3 different ways in Javascript; **let**, **const**, and **var**
+In the code snippet, you can see that we use our _define_ keyword to declare everything from variables to entire functions. Note that we comment lines with ';'.
 
-## [CONST](w3schools.com/js/js_const.asp)
+## Structure of a program in racket
 
-A const **MUST** be assigned when it is declared.
 ```
-const theWordHi = "HI";
-hi = "Bye";
+#lang racket
+(require 2htdp/image)
+(define x 1)
+(define colors (list "Red" "Orange" "Yellow" "Green" "Blue" "Purple"))
 
-Results in....
+(define (RainbowShapes lst x)
+  (cond
+   [(empty? lst) (void)]
+   [(odd? x)(print (square 20 "solid" (first lst)))  
+         (RainbowShapes (rest lst) (+ x 1))]
+   [(even? x)(print (circle 10 "solid" (first lst)))  
+         (RainbowShapes (rest lst ) (+ x 1))]))
 
-TypeError: Assignment to constant variable.
+(RainbowShapes colors x)
+```
+Above is an example of a racket program that uses conditions, defines, and recursive calls.
+
+### Parameters
+Just like many other programming languages, the functions we can create in racket take parameters. Racket is a dynamically typed language so we do not need to express the type of the parameters. This allows for flexibility but we have to be sure we are not passing in a type that would conflict with the code in the function.
+```
+(RainbowShapes lst x)
+;lst is simply a name but we intend to pass in a list
+;x is simply a name and IS NOT tied to the definition of x
+;We use the same name to add clarity when we pass it into the function call
 ```
 
-This seems kind of not useful at first because dynamically changing things is good so that is why CONST is used for variables we never want to change the value of formula numbers such as PI.
+### Cond
+```
+(cond
+ [(positive? -5) (error "doesn't get here")]
+ [(zero? -5) (error "doesn't get here, either")]
+ [(positive? 5) 'here]
+ [else #f])
+```
+
+Cond lets us create multiple expressions to be evaluated. Cond basically works out to be multiple if statements. Cond ends whenever one of the expressions is evaluated to be true. It is also necessary (most of the time, best practice) to provide an 'else' block which will be used if non of the other expressions are evaluated to be true before we reach it. 
+
+### if
+
+IF allows us to evaluate and return values 
+
+```
+(define x 5)
+> (if (positive? x) #t)
+--
+#t
+```
+We defined x as 5 and then evaluated it with positive? to check if x is positive 
+
+### f and t (false and true)
+
+'#f and #t' are used within racket to denote a value or return value to be true or false.
+
+### what? and predicates
+
+The '?' in racket is used to check the information of a value for logic.
+
+The racket documentation contains a huge list of these that you can use but there are a few common ones.
+* zero?
+* positive?
+* negagive?
+* even?
+* odd?
+
+The structure of these predicates go beyond '?' and even allow us to perform entire operations on a value.
+* string-length
+* string-set!
+* reverse
+
+The [racket documentation](https://docs.racket-lang.org/) contains an entire list of these. Using the search bar you can find anything you need, even offline, within the racket docs which can be directly accessed from dr racket itself.
+
 
 ## [LET](https://www.w3schools.com/js/js_let.asp)
 
-Let lets us declare variables but not re assign them.
+Cond lets us declare variables but not re assign them. Cond ends whenever one of the expressions is evaluated to be true.
 
 ```
 let x = 1;
