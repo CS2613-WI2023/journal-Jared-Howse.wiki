@@ -2,7 +2,7 @@
   <summary>Syntax and Semantics</summary>
   
   # Syntax and Semantics
-  Racket is a programming language that focuses on simplicity. It used circle and square brackets to parse through text top to bottom but also uses functions similar to c where we can define functions and call upon them anywhere in our program.
+  Racket is a modern version of lisp and schema. It is a programming language that focuses on simplicity. It used circle and square brackets to parse through text top to bottom but also uses functions similar to c where we can define functions and call upon them anywhere in our program.
 
   ### How we declare things
   ```
@@ -130,6 +130,13 @@ The important thing to note about pairs is their second value can actually be a 
 #### Common list operations
 There is too much to cover for each operation or predicate you can use on a list but one of the most basic useful things we can do with a list is using **first** and **rest**
 
+Racket also includes other common list operations such as
+* append
+* length
+* reverse
+* filter
+* etc
+
 ```
 (define (list 1 2 3 4))
 (define (progess lst)
@@ -155,73 +162,46 @@ It is important to analyze how brackets separate parts of a racket program.
 
 Lists and pairs have their own predicates allocated to them within #lang racket just like _list-ref_ and _first_.
 
-### [Strings](https://www.w3schools.com/js/js_strings.asp)
+## Libraries
+As stated above the libraries we use in racket cover a wide range of things because it is a general-purpose programming language. Racket has libraries ranging from lists, vectors, and IO all the way to networking and GUI programming. Chances are any problem or topic you want to do with racket you can find it within the docs.
 
-1. string: characters, single or double quote
-
-### [Booleans](https://www.w3schools.com/js/js_booleans.asp)
-
-* boolean: Same as any other language -> true, false
-
-### [Data Structs](https://www.w3schools.com/js/js_booleans.asp)
-
-* stacks, queues, PQ, linked lists, arrays, etc..
-
-```
-let arr = [];
-arr[0] = 1;
-
-let line = "Hey this is cool"
-let arr2 = line.split(" ")
-console.log(arr2[0])
-
-Result...
-
-Hey
-```
-
-We can use methods like split to turn something into an indexable structure.
-
-### Libraries
-
-Libraries let us use things and code from a library to complete tasks faster. We can use pre-written code to get things done easily.
 </details>
 <details>
 <summary>Supported Paradigms</summary>
 
 # Supported Paradigms
 
-Javascript as a programming language has lots of different purposes and functions.
+Racket as a programming language is general purpose so it covers a wide variety of purposes.
 
 ### Imperative 
-* Javascript uses loops, conditionals, and other things to modify the program and its values.
-* JavaScript recognizes and can use user input within a program.
+* Racket uses loops, conditionals, and other things to modify the program and its values.
 
 ### Object Oriented Programming
-* Javascript is object-oriented. We can define objects and use methods on them. We can use inheritance to make objects even more flexible.
+* Racket is object-oriented. We can define objects and use functions for them. We can use inheritance to make objects even more flexible.
 
 ### Functional
-* JavaScript is a functional programming language. We can make functions and call them anywhere and can be called on their own.
+* Racket is a functional programming language. We can make functions and call them anywhere and can be called on their own.
 
-### Asynchronous 
-* We can execute code independently of each other. We can use this for network requests to make things run seamlessly and not from top to bottom.  
+### Concurrency and Parallelism
+* racket has multithread and parallelism support. Although not often necessary multithread support is useful for complicated development in which you need good resources and time management for things like requests.
 </details>
-
 <details>
 <summary> Under the Hood </summary>
 
 # Under the Hood
-Javascript is a programming language that has lots of flexibility to work more like a regular terminal-based language or for extremely complex front-end web development.
+Racket is a programming language that has a lot of flexibility similar to languages like python and c but we have to determine wether or not this flexibility is worth taking advantage of.
 
-JavaScript can function just like java but has a lot more apparent flexibility than we see in python.
+Racket is flexible but also extremely complicated and requires you to go out of your way to complete tasks that would otherwise be a lot easier to accomplish in something like python. It is hard to compare where each language would have a bottleneck in terms of creative freedom but getting to that point is seemingly a lot harder in something like racket where there are less intuitive behaviours and a higher floor. Racket was honestly less intuitive and more complicated than C.
 
-Javascript is high-level with garbage collection so we do not have to worry about memory management which can be wanted or unwanted depending on your specific needs.
+Taking longer to get to a bottleneck with a programming language is not always a good thing (to some). 
+
+To combat this racket actually has an implementation that allows for more or less abstraction for programming depending on your experience and wants/needs.
+
+There is an undeniable fact that racket is less popular, especially in larger production settings, but that does not mean it does not have its use cases. For most people racket will seem useless compared to python but that does not mean racket is useless. If your specific use case would work well in racket there is no doubt it can do the job well if you are willing to start from ground zero compared to modern and more popular languages.
+
+You can get a programming job without racket, you can be happy without racket(?), or you can know racket and type lots of parentheses (and get a programming job anyway) :) 
 </details>
 
 # References
 
-[https://www.w3schools.com/js/default.asp](https://www.w3schools.com/js/default.asp)
-
-[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide)
-
-[https://nodejs.dev/en/learn/](https://nodejs.dev/en/learn/)
+https://racket-lang.org/
