@@ -1,1 +1,2 @@
-[JavScript](https://github.com/CS2613-WI2023/journal-Jared-Howse/wiki/JS)
+* [JavaScript](https://github.com/CS2613-WI2023/journal-Jared-Howse/wiki/JS)
+* [Racket](https://github.com/CS2613-WI2023/journal-Jared-Howse/wiki/Racket)
