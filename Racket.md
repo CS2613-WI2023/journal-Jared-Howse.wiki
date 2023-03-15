@@ -99,90 +99,49 @@ The structure of these predicates go beyond '?' and even allow us to perform ent
 
 The [racket documentation](https://docs.racket-lang.org/) contains an entire list of these. Using the search bar you can find anything you need, even offline, within the racket docs which can be directly accessed from dr racket itself.
 
-
-## [LET](https://www.w3schools.com/js/js_let.asp)
-
-Cond lets us declare variables but not re assign them. Cond ends whenever one of the expressions is evaluated to be true.
-
-```
-let x = 1;
-// x = 2 is allowed
-let x = 2;
-
-Results in...
-
-SyntaxError: Identifier 'x' has already been declared
-```
-If we do not use the keyword **let** again we can re assign the value. We consider using let to have scope restrictions within statements
-
-## [Var](https://www.w3schools.com/jsref/jsref_var.asp)
-
-Var lets us declare a variable just like const and let but it can start with an unassigned value.
-
-```
-var x;
-
-function hi(){
-    x = 1;
-}
-
-hi()
-console.log(x);
-
-Result...
-
-1
-```
-We can declare vars globally and change them anywhere in the program. We use curly braces just like java.
-
-# Classes, data structs, and methods
-
-## [CLASS](https://www.w3schools.com/jsref/jsref_var.asp)
-
-Classes are declared the same as java. We can add methods into classes (getters, setters, and others).
-```
-class Car {
-  constructor(name, year) {
-    this.name = name;
-    this.year = year;
-  }
-  getYear(){
-    return year;
-  }
-}
-
-Car car1 = new Car("Honda Civic", 2010);
-console.log(car1.getYear());
-```
-Objects can be created anywhere and use global and function scope.
-
-## Methods 
-
-Methods can be called on objects if they belong to one or on their own similar to C and other function-based programming languages. Functions are usually declared at the top of your program and can be called anywhere and even imported into different classes to be used.
-
-```
-function method1(param1, param2){
-   //stuff here
-}
-```
-
-Parameters do not need to have a data type when being passed into a method.
-
-
 </details>
 <details>
 <summary>Data Structures and Libraries</summary>
 
-# Data Structures and Libraries
+# Libraries and packages 
 
-Javascript features all different kinds of libraries and imports we can use to create many different things.
+Racket contains a large number of libraries. All of these libraries have packages that can be defined.
+```
+#lang racket
+or
+#lang desiredpackage
+```
 
-## Data Types
+For our assignments, we have largely just been using the racket package/library. #lang racket is the base package. Like C we can use the package for all its pre-defined and created functions just like c modules. You can achieve what ever you may want to program with the wide variety of modules available.
 
-### [Numerical](https://www.w3schools.com/js/js_numbers.asp)
-1. int: integer, whole numbers no decimals
-2. float: floating point, decimal numbers
-3. exponent: scientific notation to represent small and big numbers
+## Data Structs
+
+### Lists and pairs
+
+Lists and pairs work similarly except for the fact that a pair has exactly 2 values (or no values) but a list can have any number of values in it.
+
+Lists and pairs are defined in a similar way.
+```
+(define x (list 1 2 3 4))
+(define y (cons 2 4))
+```
+The important thing to note about pairs is their second value can actually be a list.
+
+#### Common list operations
+There is too much to cover for each operation or predicate you can use on a list but one of the most basic useful things we can do with a list is using **first** and **rest**
+
+```
+(define (list 1 2 3 4))
+(define (progess lst)
+ (cond
+   [(even? (first lst)) (print (first lst)) (progress (rest lst))]
+   [(odd? (first lst)) (progress (rest lst))]
+   ))
+```
+* The **first** keyword tells us the first element in the list. We use this within **even?** to check if the element is even, if so we print it. We then do a recursive call but pass the **rest** of the list into the call. This moves the first value to the next value. This allows us to iterate through the whole list and check all of the values for whatever information we may need.
+ 
+
+Lists and pairs have their own predicates allocated to them within #lang racket.
 
 ### [Strings](https://www.w3schools.com/js/js_strings.asp)
 
