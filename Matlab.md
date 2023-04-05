@@ -26,17 +26,45 @@ y = x + 2
 This outputs 7!
 ```
 
-### Using define simple and complex
+To say this is useful would be an understatement. It is very easy to check large data sets or arrays and their contents or anything else without needing to add a print or something else.
+
+### Basic Math Operations
+
+Although Matlab is touted for its complex mathematical functions and operations we also have to remember that it can do the basics
+
+```
+x = 1+2;
+y = 2*2;
+y = 2/2;
+```
+
+The output of these is pretty self-explanatory.
+
+### Matlab functions
+
+Matlab has a ton of built-in functions that can perform a wide variety of things from data analysis, math operations, and data conversions.
   ```
-(define x 1)
-(define lst (list 1 2 3 4 5 6))
-(define (functionName x y)
-   ;function code
-)
+x = 16;
+y = sqrt(x);
   ```
 
+```
+x = linspace(0, 10, 100); 
+y = cos(x);
 
-In the code snippet, you can see that we use our _define_ keyword to declare everything from variables to entire functions. Note that we comment lines with ';'.
+% Create a plot
+plot(x, y)
+
+% This adds labels!
+xlabel('x')
+ylabel('y')
+
+% and we can have a title
+title('Sine Wave')
+
+```
+
+
 
 ## Structure of a program in racket
 
