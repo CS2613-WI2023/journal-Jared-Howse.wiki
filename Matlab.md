@@ -64,9 +64,12 @@ title('Sine Wave')
 
 ```
 
+![](https://github.com/CS2613-WI2023/journal-Jared-Howse/blob/main/graph.png)
 
 
-## Structure of a program in racket
+It is very useful to be able to make graphs of anything you want. This functionality can also be used with pie graphs to visualize data in a different way than a regular graph.
+
+## Structure of a program in Matlab
 
 ```
 #lang racket
