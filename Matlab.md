@@ -14,7 +14,17 @@ disp(x+y);
 
 This outputs 3
   ```
-We do not need to specify any data types similar to JS and python.
+
+### Surprisingly not using a semicolon can be very useful!
+
+Removing the semicolon from the end of a line of code (values or really anything else) just prints the value out in the command window.
+
+```
+x = 5;
+y = x + 2
+
+This outputs 7!
+```
 
 ### Using define simple and complex
   ```
@@ -24,6 +34,7 @@ We do not need to specify any data types similar to JS and python.
    ;function code
 )
   ```
+
 
 In the code snippet, you can see that we use our _define_ keyword to declare everything from variables to entire functions. Note that we comment lines with ';'.
 
