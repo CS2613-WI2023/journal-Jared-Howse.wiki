@@ -143,25 +143,6 @@ end + 1 lets us add data to the end of the array.
 ```
 You can use these like a regular array or consider them a vector. With A we actually create a matrix where each ';' declares the end of a row.
 
-#### Common list operations
-There is too much to cover for each operation or predicate you can use on a list but one of the most basic useful things we can do with a list is using **first** and **rest**
-
-Racket also includes other common list operations such as
-* append
-* length
-* reverse
-* filter
-* etc
-
-```
-(define (list 1 2 3 4))
-(define (progess lst)
- (cond
-   [(even? (first lst)) (print (first lst)) (progress (rest lst))]
-   [(odd? (first lst)) (progress (rest lst))]
-   ))
-```
-
 ## Reading in files
 
 Throughout the Matlab block, the most common thing we would do for every assignment question would be to read in data. There is many ways to do this and they all have their use cases but a very common one is read matrix or csvread.
@@ -188,41 +169,40 @@ As stated above the libraries/toolboxes we use in Matlab cover a wide range of t
 
 # Supported Paradigms
 
-![images](https://user-images.githubusercontent.com/97745940/225396879-f31b1c84-f9f9-4c12-a09b-bdbeac4ded1c.jpeg)
+![](https://github.com/CS2613-WI2023/journal-Jared-Howse/blob/main/Do0PrlcX0AAtAvC.jpeg)
 
+Matlab is a complex but general-purpose programming language. 
 
-Racket as a programming language is general purpose so it covers a wide variety of purposes.
+### Procedural Programming 
+Matlab is procedural so we execute code top to bottom.
 
-### Imperative 
-* Racket uses loops, conditionals, and other things to modify the program and its values.
+### Functional Programming
+Matlab can use functions to perform computations. Functions have ultimate priority, which means that they can be passed as arguments to other functions or returned as values from functions.
 
-### Object Oriented Programming
-* Racket is object-oriented. We can define objects and use functions for them. We can use inheritance to make objects even more flexible.
+### Object-Oriented Programming
+Matlab has functions but can also be object oriented like python. Matlab supports object-oriented programming through its class and object system.
 
-### Functional
-* Racket is a functional programming language. We can make functions and call them anywhere and can be called on their own.
+### Event-Driven Programming
+Matlab can use call backs and event handlers to deal with event driven programming.
 
-### Concurrency and Parallelism
-* racket has multithread and parallelism support. Although not often necessary multithread support is useful for complicated development in which you need good resources and time management for things like requests.
+### Parallel Programming
+Matlab supports parallel programming through the Parallel Computing Toolbox, which provides tools for distributing computations across multiple processors or computers. Woohoo multithreading.
+
 </details>
 <details>
 <summary> Under the Hood </summary>
 
 # Under the Hood
-Racket is a programming language that has a lot of flexibility similar to languages like python and c but we have to determine wether or not this flexibility is worth taking advantage of.
+Matlab has a lot of functionality and flexibility but it comes down to determining if its worth it.
 
-Racket is flexible but also extremely complicated and requires you to go out of your way to complete tasks that would otherwise be a lot easier to accomplish in something like python. It is hard to compare where each language would have a bottleneck in terms of creative freedom but getting to that point is seemingly a lot harder in something like racket where there are less intuitive behaviours and a higher floor. Racket was honestly less intuitive and more complicated than C.
+Racket is flexible but with the lack of solid resources and the temptation of easier solutions like python, it is sometimes hard to justify using it. That being said Matlab of course can do many things that no other programming language can do as easily but a lot of these use cases may not apply to your general programmer, most people I know that use Matlab are engineering or kin students doing biomechanics or engineering things.
 
-Taking longer to get to a bottleneck with a programming language is not always a good thing (to some). 
+There is an undeniable fact that Matlab is complex but at least knowing of its existence could prove useful if you encounter something you want to do that you know you could do in Matlab (like graphing or something).
 
-To combat this racket actually has an implementation that allows for more or less abstraction for programming depending on your experience and wants/needs.
-
-There is an undeniable fact that racket is less popular, especially in larger production settings, but that does not mean it does not have its use cases. For most people racket will seem useless compared to python but that does not mean racket is useless. If your specific use case would work well in racket there is no doubt it can do the job well if you are willing to start from ground zero compared to modern and more popular languages.
-
-You can get a programming job without racket, you can be happy without racket(?), or you can know racket and type lots of parentheses (and get a programming job anyway) :) 
+I would not go out of my way to use Matlab but having had some exposure to it I will keep it in the mental toolbox if I need it.
 
 </details>
 
 # References
 
-https://racket-lang.org/
+My brain and [Docs](https://www.mathworks.com/help/matlab/)
