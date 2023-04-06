@@ -72,76 +72,43 @@ It is very useful to be able to make graphs of anything you want. This functiona
 ## Structure of a program in Matlab
 
 ```
-#lang racket
-(require 2htdp/image)
-(define x 1)
-(define colors (list "Red" "Orange" "Yellow" "Green" "Blue" "Purple"))
+% Factorial function program
+function f = factorial(n)
+    f = 1;
+    for i = 1:n
+        f = f * i;
+    end
+end
 
-(define (RainbowShapes lst x)
-  (cond
-   [(empty? lst) (void)]
-   [(odd? x)(print (square 20 "solid" (first lst)))  
-         (RainbowShapes (rest lst) (+ x 1))]
-   [(even? x)(print (circle 10 "solid" (first lst)))  
-         (RainbowShapes (rest lst ) (+ x 1))]))
+n = input('Enter a positive integer: ');
 
-(RainbowShapes colors x)
+fact = factorial(n);
+fprintf('%d! = %d\n', n, fact);
 ```
-Above is an example of a racket program that uses conditions, defines, and recursive calls.
+Above is an example of a Matlab program that uses a function and loop as well as user input.
+
+- Loops are declared in a simple way similar to python
+- for var = conditional (ex 1:5 loops program 5 times and the var can be used in the loop
+- For anything like loops or conditionals we use the **end** keyword
+- We organize our code with tabs just like python!
 
 ### Parameters
-Just like many other programming languages, the functions we can create in racket take parameters. Racket is a dynamically typed language so we do not need to express the type of the parameters. This allows for flexibility but we have to be sure we are not passing in a type that would conflict with the code in the function.
-```
-(RainbowShapes lst x)
-;lst is simply a name but we intend to pass in a list
-;x is simply a name and IS NOT tied to the definition of x
-;We use the same name to add clarity when we pass it into the function call
-```
+Just like many other programming languages, the functions we can create in Matlab take parameters. Matlab is a dynamically typed language so we do not need to express the type of the parameters. This allows for flexibility but we have to be sure we are not passing in a type that would conflict with the code in the function.
 
-### Cond
+
+### Conditionals
 ```
-(cond
- [(positive? -5) (error "doesn't get here")]
- [(zero? -5) (error "doesn't get here, either")]
- [(positive? 5) 'here]
- [else #f])
+if condition
+    % code to execute
+elseif condition
+    % code to execute
+end
 ```
 
-Cond lets us create multiple expressions to be evaluated. Cond basically works out to be multiple if statements. Cond ends whenever one of the expressions is evaluated to be true. It is also necessary (most of the time, best practice) to provide an 'else' block which will be used if non of the other expressions are evaluated to be true before we reach it. 
+If is a conditional just like any other programming language that utilizes the **end** keyword instead of {}.
+- else if only executes if the first if above it does not happen.
 
-### if
-
-IF allows us to evaluate and return values 
-
-```
-(define x 5)
-> (if (positive? x) #t)
---
-#t
-```
-We defined x as 5 and then evaluated it with positive? to check if x is positive 
-
-### f and t (false and true)
-
-'#f and #t' are used within racket to denote a value or return value to be true or false.
-
-### what? and predicates
-
-The '?' in racket is used to check the information of a value for logic.
-
-The racket documentation contains a huge list of these that you can use but there are a few common ones.
-* zero?
-* positive?
-* negagive?
-* even?
-* odd?
-
-The structure of these predicates go beyond '?' and even allow us to perform entire operations on a value.
-* string-length
-* string-set!
-* reverse
-
-The [racket documentation](https://docs.racket-lang.org/) contains an entire list of these. Using the search bar you can find anything you need, even offline, within the racket docs which can be directly accessed from dr racket itself.
+Matlab does not have a lot of good online resources but there is a decent amount of threads and youtube videos to figure out your (programming) problems.
 
 </details>
 <details>
@@ -149,27 +116,32 @@ The [racket documentation](https://docs.racket-lang.org/) contains an entire lis
 
 # Libraries and packages 
 
-Racket contains a large number of libraries. All of these libraries have packages that can be defined.
+Libraries in Matlab are called toolboxes. These toolboxes have functions, scripts and classes that we can use in our programs. Many of these are built in but a quick internet search could garner you results on other ones you could import into your program.
+
 ```
-#lang racket
-or
-#lang desiredpackage
+toolbox toolboxName
 ```
 
-For our assignments, we have largely just been using the racket package/library. #lang racket is the base package. Like C we can use the package for all its pre-defined and created functions just like c modules. You can achieve what ever you may want to program with the wide variety of modules available.
+Think of these of anything you can import in a language like java or python.
 
 ## Data Structs
 
-### Lists and pairs
+### Arrays
 
-Lists and pairs work similarly except for the fact that a pair has exactly 2 values (or no values) but a list can have any number of values in it.
+Arrays are the most common data structure. They are declared in a simple way.
 
-Lists and pairs are defined in a similar way.
+In MATLAB, an array is a collection of data elements that are of the same data type. Arrays can have one or more dimensions, and they can be used to store numeric or character data. MATLAB provides several types of arrays, including matrices, vectors, and cell arrays.
+
+Here are some examples of creating and manipulating arrays in MATLAB:
+
 ```
-(define x (list 1 2 3 4))
-(define y (cons 2 4))
+A = [1 2 3; 4 5 6; 7 8 9];
+B = [];
+B(end+1) = 1;
+
+end + 1 lets us add data to the end of the array.
 ```
-The important thing to note about pairs is their second value can actually be a list.
+You can use these like a regular array or consider them a vector. With A we actually create a matrix where each ';' declares the end of a row.
 
 #### Common list operations
 There is too much to cover for each operation or predicate you can use on a list but one of the most basic useful things we can do with a list is using **first** and **rest**
@@ -189,25 +161,26 @@ Racket also includes other common list operations such as
    [(odd? (first lst)) (progress (rest lst))]
    ))
 ```
-* The **first** keyword tells us the first element in the list. We use this within **even?** to check if the element is even, if so we print it. We then do a recursive call but pass the **rest** of the list into the call. This moves the first value to the next value. This allows us to iterate through the whole list and check all of the values for whatever information we may need.
 
-It is important to analyze how brackets separate parts of a racket program.
-```
-;We can also reference different indexes of lists
-> (list-ref (list 'a 'b 'c) 0)
---
-'a
-> (list-ref (list 'a 'b 'c) 1)
-'b
-> (list-ref (list 'a 'b 'c) 2)
-'c
-> (list-ref (cons 1 2) 0)
-```
+## Reading in files
 
-Lists and pairs have their own predicates allocated to them within #lang racket just like _list-ref_ and _first_.
+Throughout the Matlab block, the most common thing we would do for every assignment question would be to read in data. There is many ways to do this and they all have their use cases but a very common one is read matrix or csvread.
+```
+data = csvread('CurveData1.csv');
+
+x = data(:,1);
+y = data(:,2);
+
+set1 = data(6:25,:);
+set2 = [data(1:5,:); data(11:25,:)];
+set3 = [data(1:10,:); data(16:25,:)];
+set4 = [data(1:15,:); data(21:25,:)];
+set5 = data(1:20,:);
+```
+In the code above we read the file with the file name using **csvread**. We use the **:** as an important way to select the values we want.  The first number within the data is a row, we want all the x data so we use **:** and we only want to do this for the first column of our csv.
 
 ## Libraries
-As stated above the libraries we use in racket cover a wide range of things because it is a general-purpose programming language. Racket has libraries ranging from lists, vectors, and IO all the way to networking and GUI programming. Chances are any problem or topic you want to do with racket you can find it within the docs.
+As stated above the libraries/toolboxes we use in Matlab cover a wide range of things because it is a general-purpose programming language.
 
 </details>
 <details>
